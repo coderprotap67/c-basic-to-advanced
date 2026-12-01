@@ -1,6 +1,4 @@
-
 // Find the index number of smallest and largest
-
 #include <iostream>
 using namespace std;
 
@@ -23,10 +21,10 @@ int main() {
         }
     }
 
-    cout << "Smallest Number: " << nums[smallestindex] << endl;
+    // cout << "Smallest Number: " << nums[smallestindex] << endl;
     cout << "Smallest Index: " << smallestindex << endl;
 
-    cout << "Largest Number: " << nums[largestindex] << endl;
+    // cout << "Largest Number: " << nums[largestindex] << endl;
     cout << "Largest Index: " << largestindex << endl;
 
     return 0;
